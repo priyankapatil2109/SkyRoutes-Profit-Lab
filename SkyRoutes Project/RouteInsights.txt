@@ -1,0 +1,6 @@
+These findings use 10,000 synthetic 2025 flights; all amounts are in INR.
+Total revenue was ₹15.93 billion and operating cost was ₹15.67 billion, leaving ₹256.33 million profit.
+DEL-DXB was the most profitable route at ₹297.59 million; BOM-DEL and DEL-BOM earned ₹107.49 million and ₹90.68 million.
+Five routes lost money overall; BLR-MAA lost the most at ₹76.81 million, followed by DEL-MAA at ₹69.64 million.
+International flights earned an average profit of about ₹90,348 per flight; domestic flights averaged a loss of about ₹799 per flight.
+Average seat occupancy was 81.02%; March had the highest monthly profit at ₹63.07 million, and June was the only loss-making month at ₹4.89 million.
